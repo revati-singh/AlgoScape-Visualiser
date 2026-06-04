@@ -1,39 +1,95 @@
-**Welcome to your Base44 project** 
+# AlgoScape 🚀
 
-**About**
+An interactive algorithm visualization platform that helps students and developers understand graph algorithms through real-time visual simulations.
 
-View and Edit  your app on [Base44.com](http://Base44.com) 
+## Features
 
-This project contains everything you need to run your app locally.
+* Interactive graph creation and editing
+* Visualize graph traversal algorithms
 
-**Edit the code in your local development environment**
+  * Breadth First Search (BFS)
+  * Depth First Search (DFS)
+* Visualize shortest path algorithms
 
-Any change pushed to the repo will also be reflected in the Base44 Builder.
+  * Dijkstra's Algorithm
+  * Bellman-Ford Algorithm
+* Visualize Minimum Spanning Tree algorithms
 
-**Prerequisites:** 
+  * Prim's Algorithm
+  * Kruskal's Algorithm
+* Step-by-step algorithm execution
+* Learning panel with algorithm explanations
+* Complexity analysis and educational insights
+* Modern and responsive user interface
 
-1. Clone the repository using the project's Git URL 
-2. Navigate to the project directory
-3. Install dependencies: `npm install`
-4. Create an `.env.local` file and set the right environment variables
+## Tech Stack
 
+* React
+* Vite
+* JavaScript
+* Tailwind CSS
+* Modern UI Components
+
+## Screenshots
+
+*Add screenshots of the visualizer here.*
+
+## Getting Started
+
+### Prerequisites
+
+* Node.js (v18 or later)
+* npm
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone <repository-url>
 ```
-VITE_BASE44_APP_ID=your_app_id
-VITE_BASE44_APP_BASE_URL=your_backend_url
 
-e.g.
-VITE_BASE44_APP_ID=cbef744a8545c389ef439ea6
-VITE_BASE44_APP_BASE_URL=https://my-to-do-list-81bfaad7.base44.app
+Navigate to the project directory:
+
+```bash
+cd AlgoScape
 ```
 
-Run the app: `npm run dev`
+Install dependencies:
 
-**Publish your changes**
+```bash
+npm install
+```
 
-Open [Base44.com](http://Base44.com) and click on Publish.
+Start the development server:
 
-**Docs & Support**
+```bash
+npm run dev
+```
 
-Documentation: [https://docs.base44.com/Integrations/Using-GitHub](https://docs.base44.com/Integrations/Using-GitHub)
+Open your browser and visit:
 
-Support: [https://app.base44.com/support](https://app.base44.com/support)
+```text
+http://localhost:5173
+```
+
+## Educational Purpose
+
+AlgoScape was developed to make graph algorithms easier to understand through visual learning. Instead of only reading pseudocode, users can observe how algorithms explore nodes, process edges, and construct solutions step by step.
+
+## Future Improvements
+
+* Algorithm comparison mode
+* Performance benchmarking dashboard
+* Queue and stack visualization
+* Additional graph algorithms
+* Custom graph import/export
+* Animation speed controls
+
+## Author
+
+Revati Singh
+
+---
+
+If you find this project useful, consider giving it a ⭐ on GitHub.
